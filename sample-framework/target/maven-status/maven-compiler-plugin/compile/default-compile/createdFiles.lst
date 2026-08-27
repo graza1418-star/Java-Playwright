@@ -1,5 +1,0 @@
-factory\BrowserFactory.class
-config\ConfigReader.class
-pages\BasePage.class
-pages\InventoryPage.class
-pages\LoginPage.class
